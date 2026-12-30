@@ -1,0 +1,5 @@
+segment,customers,pct_of_base,avg_est_rev,pct_of_revenue,discount_rate,avg_rating,avg_purchases_yr
+1. True Loyalist,327,8.4,2853,15.2,10.7,4.22,17.4
+2. Subsidised Volume,935,24.0,2752,41.8,53.5,3.62,8.9
+3. Organic Small Spender,813,20.8,1057,14.0,12.8,4.09,28.7
+4. Marginal,1825,46.8,979,29.0,56.9,3.58,16.9

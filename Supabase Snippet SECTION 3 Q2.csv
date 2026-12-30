@@ -1,0 +1,5 @@
+behaviour,pct_base,pct_top_tier,lift,note
+Buys at full price,57.0,57.8,1.01,independent of value calc
+Buys monthly or more,55.9,53.9,0.96,independent of value calc
+Top-tercile rating,33.0,35.8,1.08,independent of value calc
+Pays for faster shipping,49.3,50.4,1.02,independent of value calc

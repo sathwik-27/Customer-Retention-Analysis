@@ -1,0 +1,5 @@
+category,customers,avg_prev_purchases,diff_vs_overall,pct_low_history,pct_high_history,avg_basket,discount_rate,funnel_role
+Accessories,1240,25.7,0.37,49.4,50.6,59.84,43.8,Indistinguishable
+Footwear,599,25.2,-0.12,50.4,49.6,60.26,43.2,Indistinguishable
+Clothing,1737,25.2,-0.15,50.9,49.1,60.03,42.1,Indistinguishable
+Outerwear,324,25.0,-0.39,51.2,48.8,57.17,44.4,Indistinguishable

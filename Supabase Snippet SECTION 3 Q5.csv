@@ -1,0 +1,32 @@
+attribute,value,n_loyal,pct_loyalists,pct_base,lift,caveat
+Purchase cadence,Monthly,94,28.7,14.2,2.03,partly definitional
+Purchase cadence,Fortnightly,167,51.1,27.9,1.83,partly definitional
+Shipping choice,Express,94,28.7,16.6,1.74,partly definitional
+Shipping choice,2-Day Shipping,88,26.9,16.1,1.67,partly definitional
+Gender,Female,161,49.2,32.0,1.54,independent
+Shipping choice,Next Day Air,80,24.5,16.6,1.47,partly definitional
+Payment method,Credit Card,67,20.5,17.2,1.19,independent
+Age band,25-34,72,22.0,19.4,1.14,independent
+Age band,35-44,68,20.8,18.7,1.11,independent
+Season,Summer,86,26.3,24.5,1.07,independent
+Payment method,Venmo,54,16.5,16.3,1.02,independent
+Category,Footwear,51,15.6,15.4,1.02,independent
+Category,Clothing,147,45.0,44.5,1.01,independent
+Age band,55+,99,30.3,30.2,1.00,independent
+Season,Spring,84,25.7,25.6,1.00,independent
+Category,Accessories,103,31.5,31.8,0.99,independent
+Payment method,PayPal,56,17.1,17.4,0.99,independent
+Season,Winter,80,24.5,24.9,0.98,independent
+Category,Outerwear,26,8.0,8.3,0.96,independent
+Payment method,Cash,54,16.5,17.2,0.96,independent
+Age band,45-54,60,18.3,19.3,0.95,independent
+Payment method,Bank Transfer,48,14.7,15.7,0.94,independent
+Season,Fall,77,23.5,25.0,0.94,independent
+Payment method,Debit Card,48,14.7,16.3,0.90,independent
+Gender,Male,166,50.8,68.0,0.75,independent
+Age band,Under 25,28,8.6,12.5,0.69,independent
+Purchase cadence,Quarterly,47,14.4,29.4,0.49,partly definitional
+Shipping choice,Standard,25,7.6,16.8,0.46,partly definitional
+Purchase cadence,Annually,19,5.8,14.7,0.40,partly definitional
+Shipping choice,Free Shipping,22,6.7,17.3,0.39,partly definitional
+Shipping choice,Store Pickup,18,5.5,16.7,0.33,partly definitional

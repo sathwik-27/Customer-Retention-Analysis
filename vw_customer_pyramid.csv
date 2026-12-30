@@ -1,0 +1,6 @@
+value_tier,tier_rank,customers,avg_est_rev,total_est_rev,pct_of_revenue,discount_rate
+T1 Highest,1,779,3408,2654780,43.1,42.2
+T2,2,778,2047,1592842,25.9,44.9
+T3,3,782,1331,1041173,16.9,43.0
+T4,4,778,798,620804,10.1,44.5
+T5 Lowest,5,783,311,243202,4.0,40.5

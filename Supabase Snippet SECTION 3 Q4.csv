@@ -1,0 +1,6 @@
+value_tier,customers,discount_rate_pct,avg_est_rev,discounted_revenue,margin_at_stake,pts_vs_base_rate
+T5 Lowest,783,40.5,311,14917,3729,-2.5
+T4,778,44.5,798,16535,4134,1.5
+T3,782,43.0,1331,18081,4520,0.0
+T2,778,44.9,2047,23060,5765,1.9
+T1 Highest,779,42.2,3408,26818,6705,-0.8

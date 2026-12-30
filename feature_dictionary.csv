@@ -1,0 +1,11 @@
+feature,definition,why it exists
+annual_rate,Purchases per year implied by frequency label,Turns a category into a computable number
+freq_clean,Frequency with synonym labels collapsed,"Bi-Weekly=Fortnightly, Every 3 Months=Quarterly"
+implied_tenure_yrs,Previous Purchases / annual_rate,Constructs a time axis the dataset lacks
+tenure_band,Terciles of tenure rank,"Ordinal, avoids the implausible-years problem"
+est_lifetime_rev,(Previous Purchases + 1) * Purchase Amount,Value proxy; assumes observed spend is typical
+value_tier,Quintiles of est_lifetime_rev,Feeds the customer pyramid panel
+is_discounted,Discount Applied as boolean,Single promo signal; Promo Code Used is identical
+full_price_buyer,No discount AND above-median purchase history,Commitment signal replacing subscription
+shipping_premium,Chose a paid expedited shipping option,Willingness to pay above list
+satisfaction_band,Terciles of review rating,"Relative, not absolute, satisfaction"

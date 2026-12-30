@@ -1,0 +1,6 @@
+value_tier,tier_rank,customers,avg_est_rev,pct_of_revenue,discount_rate_all,discount_rate_male,male_customers
+T1 Highest,1,779,3408,43.1,42.2,61.7,533
+T2,2,778,2047,25.9,44.9,64.7,539
+T3,3,782,1331,16.9,43.0,62.0,542
+T4,4,778,798,10.1,44.5,66.2,523
+T5 Lowest,5,783,311,4.0,40.5,61.6,515
