@@ -6,7 +6,7 @@ An end-to-end customer analytics project focused on understanding
 customer value, loyalty, promotional dependency, and retention
 opportunities for a D2C fashion brand.
 
-The project analyzes 3,900 customers using Python, PostgreSQL,
+The project analyzes 3,900 customers using Python, MySQL,
 and Power BI to translate customer data into actionable business
 strategies.
 
@@ -22,7 +22,7 @@ strategies.
 
 - Python — Data cleaning, feature engineering and statistical analysis
 - Pandas & NumPy — Data manipulation
-- PostgreSQL — Customer segmentation and business analytics
+- MySQL — Customer segmentation and business analytics
 - Supabase — Database management
 - Power BI — Interactive dashboard and visualization
 - Jupyter Notebook — Exploratory data analysis
